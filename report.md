@@ -317,6 +317,23 @@ Pre každú metódu boli automaticky vygenerované hodnotiace hárky a kľúče 
 
 Lepší postup podľa Chang et al. (2009) je vyberať vniknuté slovo, ktoré má v danom zhluku nízku a v inom zhluku vysokú váhu c-TF-IDF.
 
+#### Automatizovaný hodnotiteľ (LLM) ako dočasná náhrada
+
+Kým nie sú odpovede ľudí, hárky vyplnil jazykový model (Claude Opus 5.5) v úlohe hodnotiteľa, podobne ako Stammbach et al. (2023), ktorí ukázali, že hodnotenia LLM v teste vniknutého slova dobre korelujú s ľudskými. Model videl len hárky `*_hodnotitel.csv`, kľúče `*_kluc.csv` až po vyplnení. Odpovede sú v `outputs/sme/intruder/answers_llm/claude-opus-5-5/`, vyhodnotenie (`uv run python -m src.intruder_score --dataset sme --answers answers_llm`) v `outputs/sme/intruder/scores_answers_llm.csv`.
+
+| Metóda | TF-IDF | e5-sk-small | me5-large-instruct |
+|---|---:|---:|---:|
+| KMeans (k = 12, známe) | 11/12 (0,917) | 12/12 (1,000) | 12/12 (1,000) |
+| KMeans (k podľa silhouette) | 25/30 (0,833) | 3/3 (1,000) | 1/2 (0,500)¹ |
+| UMAP + HDBSCAN (eom) | – | 56/56 (1,000) | 108/109 (0,991) |
+| UMAP + HDBSCAN (leaf) | – | 69/70 (0,986) | 118/118 (1,000) |
+
+¹ Pri dvoch zhlukoch nesú obe sady všeobecné slová (*slovensko, vláda, človek, slovenský*), vniknuté slovo *slovenský* sa nedá odlíšiť.
+
+- **Embeddingové zhluky majú takmer dokonalú presnosť (0,99–1,00), TF-IDF nižšiu (0,92 a 0,83).** Päť chýb pri TF-IDF (k = 30) a jedna pri k = 12 vznikli v zhlukoch s nesúrodými top slovami (napr. *obchod, varovať, podcast, nájsť, dieťa, malý*), kde žiadne slovo nevytŕča. To súhlasí s NPMI aj s kvalitatívnym rozborom.
+- **Test nerozlišuje medzi embeddingovými metódami (strop).** Vniknuté slovo sa vyberá z top 3 slov iného zhluku, takže je to typicky silné slovo inej témy (*vojac* medzi slovami o lietadlách, *františek* medzi slovami o počasí). Pre jemnejšie porovnanie treba ťažšie vniknuté slová (pozri vyššie).
+- **Obmedzenia:** LLM nie je ľudský hodnotiteľ, ide o jedného hodnotiteľa (bez zhody medzi hodnotiteľmi) a model pred testom pracoval s výstupmi projektu (tabuľky zhlukov), takže nie je úplne nezávislý. Výsledok preto chápeme ako horný odhad, ktorý ľudské hodnotenie nenahrádza.
+
 #### Automatická koherencia popisov (NPMI)
 
 Ako náhradu, kým nie je ľudské hodnotenie, uvádzame koherenciu NPMI top 10 c-TF-IDF slov (`outputs/sme/extra/ami_npmi.csv`, priemer cez zhluky; posledný riadok tabuľky v časti 4.1):
@@ -325,7 +342,7 @@ Ako náhradu, kým nie je ľudské hodnotenie, uvádzame koherenciu NPMI top 10 
 - **Varianty HDBSCAN pri me5-large majú zápornú NPMI.** Ide o viac než 100 malých zhlukov.
 - **Obmedzenie:** NPMI počítame na tom istom korpuse s veľmi krátkymi dokumentmi (medián 19 slov). Veľa dvojíc slov sa spolu nevyskytne ani raz a dostane hodnotu −1, preto sú absolútne hodnoty nízke a zmysluplné je len poradie metód.
 
-**Odpoveď na VO3 (čiastočná):** Kvalitatívne poskytuje c-TF-IDF spolu s reprezentatívnymi titulkami pre embeddingové zhluky dobre pomenovateľné témy (tabuľka vyššie), kým popisy zhlukov TF-IDF sú nesúrodé. NPMI tento rozdiel potvrdzuje aj kvantitatívne. Ľudské overenie testom vniknutého slova zostáva otvorené.
+**Odpoveď na VO3 (čiastočná):** Kvalitatívne poskytuje c-TF-IDF spolu s reprezentatívnymi titulkami pre embeddingové zhluky dobre pomenovateľné témy (tabuľka vyššie), kým popisy zhlukov TF-IDF sú nesúrodé. NPMI tento rozdiel potvrdzuje aj kvantitatívne a automatizovaný test vniknutého slova tiež (presnosť 0,99–1,00 pre embeddingy, 0,83–0,92 pre TF-IDF). Ľudské overenie zostáva otvorené.
 
 ### 4.5 Kontrolný experiment na 20 Newsgroups
 
@@ -369,7 +386,7 @@ Dôležitý rozdiel oproti SMESum ukazuje analýza citlivosti (`outputs/20ng/sen
 3. **Chybovosť a šum pri HDBSCAN:** HDBSCAN v 5D UMAP priestore produkuje na krátkych správach buď 2 megazhluky (`eom` pri `min_cluster_size >= 40`), alebo veľmi vysoký podiel šumu (`27 % – 54 %`), pričom v *holdout* režime pri `leaf` nezaradil takmer 70 % nových dokumentov. **Vylepšenie:** testovanie mäkkého priradenia cez pravdepodobnosti HDBSCAN (`all_points_membership_vectors`) alebo hybridný krok, ktorý body zo šumu dodatočne priradí k najbližšiemu centroidu existujúcich zhlukov pri prekročení prahu kosínusovej podobnosti.
 4. **Lematizačné artefakty a zvyškový slovník v c-TF-IDF:** Hoci pridanie zoznamu všeobecných slovies a prídavných mien (`_DESC_STOPWORDS`) výrazne zlepšilo čitateľnosť popisov, pri zriedkavých alebo prebraných slovách produkuje Stanza občasné chyby základného tvaru (napr. *etap, góla, zatkel, stipček, lietaľlo*). **Vylepšenie:** doplnenie slovenskej lemmatizácie o normalizáciu redakčných značiek a využitie automatického zhrnutia kľúčových slov a reprezentatívnych titulkov pomocou LLM (`describe.llm_name`).
 5. **Neporovnateľnosť Silhouette naprieč rôznymi priestormi:** Hodnoty Silhouette skóre (napr. `0,092` pre 100D TF-IDF+LSA vs. `0,046` pre 384D `e5-sk-small` vs. `0,137` pre 1024D `me5-large-instruct`) nemožno brať ako priame porovnanie kvality medzi rôznymi reprezentáciami, pretože distribúcia kosínusových vzdialeností závisí od dimenzionality a koncentrácie vektorov na hyperguli (*anisotropy*).
-6. **Chýbajúce ľudské hodnotenie a jeden holdout split:** VO3 je zatiaľ zodpovedaná len kvalitatívne a automatickou metrikou NPMI, ktorá na krátkych textoch dáva nízke absolútne hodnoty. Holdout používa jedno stratifikované rozdelenie 80/20 so seedom 42, takže nevieme odhadnúť rozptyl výsledkov na nových dokumentoch. **Vylepšenie:** zber odpovedí aspoň od troch nezávislých hodnotiteľov (`src/intruder_score.py`) a opakovaný holdout cez viac rozdelení.
+6. **Chýbajúce ľudské hodnotenie a jeden holdout split:** VO3 je zatiaľ zodpovedaná len kvalitatívne, automatickou metrikou NPMI, ktorá na krátkych textoch dáva nízke absolútne hodnoty, a testom vniknutého slova s jedným automatizovaným hodnotiteľom (LLM), ktorý pri embeddingoch naráža na strop. Holdout používa jedno stratifikované rozdelenie 80/20 so seedom 42, takže nevieme odhadnúť rozptyl výsledkov na nových dokumentoch. **Vylepšenie:** zber odpovedí aspoň od troch nezávislých hodnotiteľov (`src/intruder_score.py`) a opakovaný holdout cez viac rozdelení.
 7. **Výsledky HDBSCAN závisia od jedného behu:** Hlavné výsledky HDBSCAN pochádzajú z jedného behu UMAP (seed 42). Pri `e5-sk-small (eom)` sa tento beh ukázal ako výnimka (časť 4.2). **Vylepšenie:** pri hustotných metódach vždy uvádzať rozdelenie počtu zhlukov naprieč seedmi a hyperparametre voliť podľa stability, nie podľa jedného behu.
 
 ---
@@ -380,7 +397,7 @@ Porovnali sme lexikálnu reprezentáciu TF-IDF + LSA s dvoma transformátorovým
 
 - **VO1 (reprezentácia):** Embeddingy jasne prekonávajú TF-IDF + LSA. Pri $k = 12$ stúpne AMI z 0,153 (TF-IDF) na 0,347 (`e5-sk-small`) a 0,423 (`me5-large-instruct`) a ARI z 0,100 na 0,200 a 0,261. Popisy zhlukov sú na SMESum koherentnejšie: priemerná NPMI je pri TF-IDF záporná (−0,078), pri `e5-sk-small` kladná (0,060) a pri `me5-large-instruct` približne nulová (−0,002). Na 20NG je poradie NPMI opačné (časť 4.5). Výhoda pretrváva na nových dokumentoch (holdout ARI 0,067 vs. 0,253) aj na dlhších anglických textoch 20NG. Väčší viacjazyčný inštrukčný model je najpresnejší, no reprezentáciu počíta asi 30× dlhšie než malý slovenský model (323 s vs. 11 s). Poradie modelov zodpovedá benchmarku SkMTEB.
 - **VO2 (algoritmus):** Pre úlohu zhody s rubrikami a priebežné zaraďovanie nových dokumentov je najlepšou voľbou **K-Means so známym $k$ nad embeddingami**: najvyššie AMI aj ARI, 100 % priradených nových dokumentov a stabilita párového ARI okolo 0,70. UMAP + HDBSCAN po odfiltrovaní šumu vytvára veľmi čisté mikrotémy, no pri rovnakom počte zhlukov a na rovnakých dokumentoch je jeho náskok pred K-Means malý (`e5-sk-small`) alebo žiadny (`me5-large-instruct`). Platí zaň 27–54 % nezaradených dokumentov a nižšou úspešnosťou priradenia nových dokumentov (30–68 %). Varianta `eom` je na SMESum nestabilná: pri 10 z 11 seedov a v 7 z 9 kombinácií hyperparametrov sa zrúti na 2 zhluky. Na 20NG sa to nedeje, ide teda o vlastnosť dát. Automatická voľba $k$ cez Silhouette na týchto dátach zlyháva pri všetkých reprezentáciách.
-- **VO3 (interpretovateľnosť):** c-TF-IDF spolu s reprezentatívnymi titulkami dáva pri embeddingových zhlukoch ľahko pomenovateľné témy (12 tém v časti 4.4), pri TF-IDF nesúrodé megazhluky. Na SMESum to potvrdzuje aj NPMI, no táto metrika lexikálne metódy systematicky zvýhodňuje (na 20NG vychádza lepšie TF-IDF). Ľudský test vniknutého slova je pripravený, no zatiaľ nebol vyhodnotený, preto VO3 považujeme za zodpovedanú len čiastočne.
+- **VO3 (interpretovateľnosť):** c-TF-IDF spolu s reprezentatívnymi titulkami dáva pri embeddingových zhlukoch ľahko pomenovateľné témy (12 tém v časti 4.4), pri TF-IDF nesúrodé megazhluky. Na SMESum to potvrdzuje aj NPMI, no táto metrika lexikálne metódy systematicky zvýhodňuje (na 20NG vychádza lepšie TF-IDF). Test vniknutého slova s automatizovaným hodnotiteľom (LLM) dáva embeddingovým zhlukom presnosť 0,99–1,00 a TF-IDF 0,83–0,92. Ľudský test je pripravený, no zatiaľ nebol vyhodnotený, preto VO3 považujeme za zodpovedanú len čiastočne.
 
 **Odporúčanie pre manažment znalostí:** Na tematické štruktúrovanie a zaraďovanie nových dokumentov v slovenskom spravodajskom archíve odporúčame `me5-large-instruct` (prípadne `e5-sk-small`, ak záleží na výpočtovom čase) + K-Means s počtom tém určeným doménovo, nie cez Silhouette, a popis zhlukov c-TF-IDF s reprezentatívnymi titulkami. UMAP + HDBSCAN (`leaf`) má zmysel ako doplnkový nástroj na objavovanie úzkych mikrotém a odľahlých dokumentov. Jeho výsledky treba overiť na viacerých seedoch.
 
@@ -407,8 +424,9 @@ Porovnali sme lexikálnu reprezentáciu TF-IDF + LSA s dvoma transformátorovým
 17. Röder, M., Both, A., & Hinneburg, A. (2015). *Exploring the Space of Topic Coherence Measures*. Proceedings of WSDM 2015, 399–408.
 18. Rosenberg, A., & Hirschberg, J. (2007). *V-Measure: A Conditional Entropy-Based External Cluster Evaluation Measure*. EMNLP-CoNLL 2007.
 19. Rousseeuw, P. J. (1987). *Silhouettes: A graphical aid to the interpretation and validation of cluster analysis*. Journal of Computational and Applied Mathematics, 20, 53–65.
-20. Šuppa, M., Ridzik, A., Hládek, D., Kňažeková, N., & Ondrejová, V. (2026). *SkMTEB: Slovak Massive Text Embedding Benchmark and Model Adaptation*. Proceedings of ACL 2026 (Long Papers). arXiv:2606.13647.
-21. Vinh, N. X., Epps, J., & Bailey, J. (2010). *Information Theoretic Measures for Clusterings Comparison: Variants, Properties, Normalization and Correction for Chance*. Journal of Machine Learning Research, 11, 2837–2854.
-22. Wang, L., Yang, N., Huang, X., Yang, L., Majumder, R., & Wei, F. (2024). *Multilingual E5 Text Embeddings: A Technical Report*. arXiv preprint arXiv:2402.05672.
+20. Stammbach, D., Zouhar, V., Hoyle, A., Sachan, M., & Ash, E. (2023). *Revisiting Automated Topic Model Evaluation with Large Language Models*. Proceedings of EMNLP 2023.
+21. Šuppa, M., Ridzik, A., Hládek, D., Kňažeková, N., & Ondrejová, V. (2026). *SkMTEB: Slovak Massive Text Embedding Benchmark and Model Adaptation*. Proceedings of ACL 2026 (Long Papers). arXiv:2606.13647.
+22. Vinh, N. X., Epps, J., & Bailey, J. (2010). *Information Theoretic Measures for Clusterings Comparison: Variants, Properties, Normalization and Correction for Chance*. Journal of Machine Learning Research, 11, 2837–2854.
+23. Wang, L., Yang, N., Huang, X., Yang, L., Majumder, R., & Wei, F. (2024). *Multilingual E5 Text Embeddings: A Technical Report*. arXiv preprint arXiv:2402.05672.
 
 **Dáta a modely:** `NaiveNeuron/SMESum` (HuggingFace Hub, revízia `c5a6521a4ddce3450fb04ba218623681a9189c6d`); `slovak-nlp/e5-sk-small` (revízia `46b768ac`); `intfloat/multilingual-e5-large-instruct` (revízia `274baa43`); 20 Newsgroups (`sklearn.datasets.fetch_20newsgroups`).

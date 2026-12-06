@@ -27,6 +27,7 @@ a uloží ich do `outputs/<dataset>/intruder/answers/<meno>/`. Vyhodnotenie (pre
 
 ```bash
 uv run python -m src.intruder_score --dataset sme
+uv run python -m src.intruder_score --dataset sme --answers answers_llm   # automatizovaný hodnotiteľ (LLM), oddelene
 ```
 
 ## Čo beh vytvorí (`outputs/<dataset>/`)

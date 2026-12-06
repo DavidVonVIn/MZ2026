@@ -6,6 +6,9 @@ outputs/<dataset>/intruder/answers/<hodnotiteľ>/<metóda>_hodnotitel.csv.
 
 Výstup: presnosť (model precision, Chang et al., 2009) pre každú metódu a hodnotiteľa,
 priemer cez hodnotiteľov a zhoda hodnotiteľov (podiel zhlukov, kde všetci odpovedali rovnako).
+
+Automatizovaný hodnotiteľ (LLM) má odpovede oddelene v outputs/<dataset>/intruder/answers_llm/<model>/
+a vyhodnocuje sa zvlášť: --answers answers_llm (Stammbach et al., 2023). Nenahrádza ľudské hodnotenie.
 """
 from __future__ import annotations
 
@@ -16,12 +19,12 @@ import pandas as pd
 from src.config import load_config
 
 
-def score(dataset: str) -> pd.DataFrame:
+def score(dataset: str, answers_dir: str = "answers") -> pd.DataFrame:
     cfg = load_config()
     base = cfg["paths"]["outputs"] / dataset / "intruder"
-    raters = sorted(p for p in (base / "answers").glob("*") if p.is_dir())
+    raters = sorted(p for p in (base / answers_dir).glob("*") if p.is_dir())
     if not raters:
-        raise SystemExit(f"Žiadne vyplnené hárky v {base / 'answers'}/<hodnotiteľ>/")
+        raise SystemExit(f"Žiadne vyplnené hárky v {base / answers_dir}/<hodnotiteľ>/")
     rows, answers = [], {}
     for key_path in sorted(base.glob("*_kluc.csv")):
         method = key_path.name.removesuffix("_kluc.csv")
@@ -41,15 +44,18 @@ def score(dataset: str) -> pd.DataFrame:
                                         precision_std=("precision", "std")).reset_index()
     summary["agreement"] = summary["method"].map(
         lambda m: float(pd.DataFrame(answers[m]).nunique(axis=1).eq(1).mean()) if len(answers[m]) > 1 else None)
-    res.to_csv(base / "scores_per_rater.csv", index=False)
-    summary.to_csv(base / "scores.csv", index=False)
+    suffix = "" if answers_dir == "answers" else f"_{answers_dir}"
+    res.to_csv(base / f"scores_per_rater{suffix}.csv", index=False)
+    summary.to_csv(base / f"scores{suffix}.csv", index=False)
     return summary.sort_values("precision_mean", ascending=False)
 
 
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--dataset", required=True, choices=["sme", "20ng"])
-    print(score(ap.parse_args().dataset).to_string(index=False))
+    ap.add_argument("--answers", default="answers", help="priečinok s odpoveďami (answers alebo answers_llm)")
+    args = ap.parse_args()
+    print(score(args.dataset, args.answers).to_string(index=False))
 
 
 if __name__ == "__main__":
