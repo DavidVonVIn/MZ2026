@@ -1,0 +1,111 @@
+# Všetky parametre experimentu. Kód nemá žiadne natvrdo zapísané hodnoty.
+seed: 42
+
+paths:
+  raw: data/raw
+  processed: data/processed
+  embeddings: data/embeddings
+  models: data/models
+  outputs: outputs
+  mlflow: mlruns
+
+datasets:
+  sme:
+    source: hf
+    hf_id: NaiveNeuron/SMESum
+    revision: c5a6521a4ddce3450fb04ba218623681a9189c6d   # rovnaká ako v SkMTEB / MTEB
+    split: test                                         # SkMTEB hodnotí na test splite
+    text_fields: [title, introduction]                  # protokol SMESumCategoryClustering
+    title_field: title
+    label_field: category
+    drop_labels: ["none"]
+    language: sk
+    sample_size: null                                   # null = celý split
+    license: "obsah © Petit Press (akademické použitie), split MIT"
+  20ng:
+    source: sklearn
+    language: en
+    sample_size: null
+    license: "public domain (scikit-learn fetch_20newsgroups)"
+
+preprocess:
+  min_words: 3            # kratšie dokumenty sa vyradia
+  embed_max_chars: 2000   # orezanie pred tokenizáciou modelu
+  keep_upos: [NOUN, PROPN, ADJ, VERB]   # lematizácia Stanza, zvyšok sa považuje za stopwords
+  stanza_batch_size: 256
+
+tfidf:
+  max_features: 20000
+  ngram_range: [1, 2]
+  min_df: 3
+  max_df: 0.5
+  svd_components: 100
+
+embedding_models:
+  e5-sk-small:
+    name: slovak-nlp/e5-sk-small
+    revision: 46b768ac6dd3b36d977d924f3ba8a087cd362a5a
+    prefix: ""            # model card: pre zhlukovanie bez prefixu
+    max_seq_length: 512
+    batch_size: 64
+  e5-sk-small-query:     # iba pre experiment s prefixom (SkMTEB: prefix pomohol malému modelu)
+    name: slovak-nlp/e5-sk-small
+    revision: 46b768ac6dd3b36d977d924f3ba8a087cd362a5a
+    prefix: "query: "
+    max_seq_length: 512
+    batch_size: 64
+  me5-large-instruct:
+    name: intfloat/multilingual-e5-large-instruct
+    revision: 274baa43b0e13e37fafa6428dbc7938e62e5c439
+    prefix: "Instruct: Identify the topic or theme of the given text.\nQuery: "   # prompt úlohy z MTEB
+    max_seq_length: 512
+    batch_size: 16
+
+main_models: [e5-sk-small, me5-large-instruct]
+prefix_ablation: [e5-sk-small, e5-sk-small-query]
+sensitivity_model: e5-sk-small
+
+device: auto   # auto = mps, ak je dostupné, inak cpu
+
+kmeans:
+  k_min: 2
+  k_max: 30
+  n_init: 10
+  silhouette_sample: 4000
+
+umap:
+  n_components: 5
+  n_neighbors: 15
+  min_dist: 0.0
+  metric: cosine
+
+hdbscan:
+  # 15 ≈ téma musí mať aspoň ~15 článkov (BERTopic používa 10). Pri 40+ EOM na SME
+  # spojí korpus do 2 megazhlukov, pozri citlivosť v outputs/<dataset>/sensitivity.csv
+  min_cluster_size: 15
+  min_samples: null
+  cluster_selection_method: eom
+
+describe:
+  top_n_words: 10
+  n_representative: 3
+
+evaluation:
+  seeds: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+  holdout: 0.2
+  sensitivity:
+    min_cluster_size: [15, 40, 100]
+    n_neighbors: [5, 15, 50]
+    cluster_selection_method: [eom, leaf]
+
+viz:
+  template: plotly_white
+  noise_color: "#B0B0B0"
+  palette: [
+    "#4E79A7", "#F28E2B", "#E15759", "#76B7B2", "#59A14F", "#EDC948", "#B07AA1",
+    "#FF9DA7", "#9C755F", "#1F77B4", "#D62728", "#2CA02C", "#9467BD", "#8C564B",
+    "#E377C2", "#17BECF", "#BCBD22", "#7F7F7F", "#AEC7E8", "#FFBB78", "#98DF8A",
+    "#FF9896", "#C5B0D5", "#C49C94", "#F7B6D2", "#DBDB8D", "#9EDAE5", "#393B79",
+    "#637939", "#8C6D31"
+  ]
+  export_pdf: true

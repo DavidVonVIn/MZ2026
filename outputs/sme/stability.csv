@@ -1,0 +1,651 @@
+seed,metrika,hodnota,metóda
+0.0,ARI voči kategóriám,0.07400545841798681,"tfidf + KMeans (k=12, známe)"
+0.0,V-measure,0.15781769083445255,"tfidf + KMeans (k=12, známe)"
+1.0,ARI voči kategóriám,0.054907219216618175,"tfidf + KMeans (k=12, známe)"
+1.0,V-measure,0.13745994775409062,"tfidf + KMeans (k=12, známe)"
+2.0,ARI voči kategóriám,0.08802726044018404,"tfidf + KMeans (k=12, známe)"
+2.0,V-measure,0.1512034197451536,"tfidf + KMeans (k=12, známe)"
+3.0,ARI voči kategóriám,0.05299661054542916,"tfidf + KMeans (k=12, známe)"
+3.0,V-measure,0.13941475906095502,"tfidf + KMeans (k=12, známe)"
+4.0,ARI voči kategóriám,0.0857217714174388,"tfidf + KMeans (k=12, známe)"
+4.0,V-measure,0.14761535126151795,"tfidf + KMeans (k=12, známe)"
+5.0,ARI voči kategóriám,0.07946651899558381,"tfidf + KMeans (k=12, známe)"
+5.0,V-measure,0.14835876225460412,"tfidf + KMeans (k=12, známe)"
+6.0,ARI voči kategóriám,0.08734268785953914,"tfidf + KMeans (k=12, známe)"
+6.0,V-measure,0.15832528993422618,"tfidf + KMeans (k=12, známe)"
+7.0,ARI voči kategóriám,0.0712383120434189,"tfidf + KMeans (k=12, známe)"
+7.0,V-measure,0.14791661787905067,"tfidf + KMeans (k=12, známe)"
+8.0,ARI voči kategóriám,0.07463892204431352,"tfidf + KMeans (k=12, známe)"
+8.0,V-measure,0.15845980537386867,"tfidf + KMeans (k=12, známe)"
+9.0,ARI voči kategóriám,0.04929865851231739,"tfidf + KMeans (k=12, známe)"
+9.0,V-measure,0.14851100732370476,"tfidf + KMeans (k=12, známe)"
+,ARI medzi seedmi,0.5101159158886152,"tfidf + KMeans (k=12, známe)"
+,ARI medzi seedmi,0.49933071565690057,"tfidf + KMeans (k=12, známe)"
+,ARI medzi seedmi,0.5903401585838377,"tfidf + KMeans (k=12, známe)"
+,ARI medzi seedmi,0.5558431358483633,"tfidf + KMeans (k=12, známe)"
+,ARI medzi seedmi,0.4248460612350206,"tfidf + KMeans (k=12, známe)"
+,ARI medzi seedmi,0.5294138310483032,"tfidf + KMeans (k=12, známe)"
+,ARI medzi seedmi,0.43266548087023177,"tfidf + KMeans (k=12, známe)"
+,ARI medzi seedmi,0.530176994264539,"tfidf + KMeans (k=12, známe)"
+,ARI medzi seedmi,0.7005816703017935,"tfidf + KMeans (k=12, známe)"
+,ARI medzi seedmi,0.5487621077394229,"tfidf + KMeans (k=12, známe)"
+,ARI medzi seedmi,0.6021876863224117,"tfidf + KMeans (k=12, známe)"
+,ARI medzi seedmi,0.43068336629058135,"tfidf + KMeans (k=12, známe)"
+,ARI medzi seedmi,0.5337945953723818,"tfidf + KMeans (k=12, známe)"
+,ARI medzi seedmi,0.8123936395156596,"tfidf + KMeans (k=12, známe)"
+,ARI medzi seedmi,0.5597793632897604,"tfidf + KMeans (k=12, známe)"
+,ARI medzi seedmi,0.6273063958798526,"tfidf + KMeans (k=12, známe)"
+,ARI medzi seedmi,0.4637206807866791,"tfidf + KMeans (k=12, známe)"
+,ARI medzi seedmi,0.6435913749531025,"tfidf + KMeans (k=12, známe)"
+,ARI medzi seedmi,0.39820668348390614,"tfidf + KMeans (k=12, známe)"
+,ARI medzi seedmi,0.4695150158819463,"tfidf + KMeans (k=12, známe)"
+,ARI medzi seedmi,0.6069854909510854,"tfidf + KMeans (k=12, známe)"
+,ARI medzi seedmi,0.5787421465992092,"tfidf + KMeans (k=12, známe)"
+,ARI medzi seedmi,0.5976755020152895,"tfidf + KMeans (k=12, známe)"
+,ARI medzi seedmi,0.4393981148497974,"tfidf + KMeans (k=12, známe)"
+,ARI medzi seedmi,0.46259086931464916,"tfidf + KMeans (k=12, známe)"
+,ARI medzi seedmi,0.4342141672316023,"tfidf + KMeans (k=12, známe)"
+,ARI medzi seedmi,0.5844319301536518,"tfidf + KMeans (k=12, známe)"
+,ARI medzi seedmi,0.5435424957384617,"tfidf + KMeans (k=12, známe)"
+,ARI medzi seedmi,0.6615907208551406,"tfidf + KMeans (k=12, známe)"
+,ARI medzi seedmi,0.5690813348846419,"tfidf + KMeans (k=12, známe)"
+,ARI medzi seedmi,0.5123959719483762,"tfidf + KMeans (k=12, známe)"
+,ARI medzi seedmi,0.42247919545192314,"tfidf + KMeans (k=12, známe)"
+,ARI medzi seedmi,0.4885573601275332,"tfidf + KMeans (k=12, známe)"
+,ARI medzi seedmi,0.4563084412575641,"tfidf + KMeans (k=12, známe)"
+,ARI medzi seedmi,0.5595364533467533,"tfidf + KMeans (k=12, známe)"
+,ARI medzi seedmi,0.4764352883917037,"tfidf + KMeans (k=12, známe)"
+,ARI medzi seedmi,0.7791735852681694,"tfidf + KMeans (k=12, známe)"
+,ARI medzi seedmi,0.4518464963937864,"tfidf + KMeans (k=12, známe)"
+,ARI medzi seedmi,0.3731655592421425,"tfidf + KMeans (k=12, známe)"
+,ARI medzi seedmi,0.562405635595474,"tfidf + KMeans (k=12, známe)"
+,ARI medzi seedmi,0.7643185246966299,"tfidf + KMeans (k=12, známe)"
+,ARI medzi seedmi,0.4637285632364875,"tfidf + KMeans (k=12, známe)"
+,ARI medzi seedmi,0.5420058066730089,"tfidf + KMeans (k=12, známe)"
+,ARI medzi seedmi,0.4430617004258905,"tfidf + KMeans (k=12, známe)"
+,ARI medzi seedmi,0.5679988746414056,"tfidf + KMeans (k=12, známe)"
+0.0,ARI voči kategóriám,0.046810914289307684,"tfidf + KMeans (k=30, silhouette)"
+0.0,V-measure,0.1725061288989811,"tfidf + KMeans (k=30, silhouette)"
+1.0,ARI voči kategóriám,0.036365839470461014,"tfidf + KMeans (k=30, silhouette)"
+1.0,V-measure,0.15292316569533687,"tfidf + KMeans (k=30, silhouette)"
+2.0,ARI voči kategóriám,0.033315575884942016,"tfidf + KMeans (k=30, silhouette)"
+2.0,V-measure,0.1625749236367434,"tfidf + KMeans (k=30, silhouette)"
+3.0,ARI voči kategóriám,0.042184083387611045,"tfidf + KMeans (k=30, silhouette)"
+3.0,V-measure,0.17041691977516754,"tfidf + KMeans (k=30, silhouette)"
+4.0,ARI voči kategóriám,0.04271710082853361,"tfidf + KMeans (k=30, silhouette)"
+4.0,V-measure,0.16587319070446205,"tfidf + KMeans (k=30, silhouette)"
+5.0,ARI voči kategóriám,0.03781416796173257,"tfidf + KMeans (k=30, silhouette)"
+5.0,V-measure,0.163249717452644,"tfidf + KMeans (k=30, silhouette)"
+6.0,ARI voči kategóriám,0.046454679943286205,"tfidf + KMeans (k=30, silhouette)"
+6.0,V-measure,0.15817060186381568,"tfidf + KMeans (k=30, silhouette)"
+7.0,ARI voči kategóriám,0.04741056778636425,"tfidf + KMeans (k=30, silhouette)"
+7.0,V-measure,0.1627225914013214,"tfidf + KMeans (k=30, silhouette)"
+8.0,ARI voči kategóriám,0.057605024058564124,"tfidf + KMeans (k=30, silhouette)"
+8.0,V-measure,0.16545393903068972,"tfidf + KMeans (k=30, silhouette)"
+9.0,ARI voči kategóriám,0.04321934162615937,"tfidf + KMeans (k=30, silhouette)"
+9.0,V-measure,0.1548128619952083,"tfidf + KMeans (k=30, silhouette)"
+,ARI medzi seedmi,0.4127353002331151,"tfidf + KMeans (k=30, silhouette)"
+,ARI medzi seedmi,0.45862905033177587,"tfidf + KMeans (k=30, silhouette)"
+,ARI medzi seedmi,0.4435696234247514,"tfidf + KMeans (k=30, silhouette)"
+,ARI medzi seedmi,0.6106784161956513,"tfidf + KMeans (k=30, silhouette)"
+,ARI medzi seedmi,0.46648907217827335,"tfidf + KMeans (k=30, silhouette)"
+,ARI medzi seedmi,0.5002236795388247,"tfidf + KMeans (k=30, silhouette)"
+,ARI medzi seedmi,0.5379029749676282,"tfidf + KMeans (k=30, silhouette)"
+,ARI medzi seedmi,0.5238003089690626,"tfidf + KMeans (k=30, silhouette)"
+,ARI medzi seedmi,0.4930482898223121,"tfidf + KMeans (k=30, silhouette)"
+,ARI medzi seedmi,0.31882106059595444,"tfidf + KMeans (k=30, silhouette)"
+,ARI medzi seedmi,0.4311572606533998,"tfidf + KMeans (k=30, silhouette)"
+,ARI medzi seedmi,0.4077746878193863,"tfidf + KMeans (k=30, silhouette)"
+,ARI medzi seedmi,0.44167523798589153,"tfidf + KMeans (k=30, silhouette)"
+,ARI medzi seedmi,0.5224885163220461,"tfidf + KMeans (k=30, silhouette)"
+,ARI medzi seedmi,0.3986802186728515,"tfidf + KMeans (k=30, silhouette)"
+,ARI medzi seedmi,0.5035674855616359,"tfidf + KMeans (k=30, silhouette)"
+,ARI medzi seedmi,0.3767953485565029,"tfidf + KMeans (k=30, silhouette)"
+,ARI medzi seedmi,0.41733712401392187,"tfidf + KMeans (k=30, silhouette)"
+,ARI medzi seedmi,0.47361733768829056,"tfidf + KMeans (k=30, silhouette)"
+,ARI medzi seedmi,0.39364644787233616,"tfidf + KMeans (k=30, silhouette)"
+,ARI medzi seedmi,0.43368033547747215,"tfidf + KMeans (k=30, silhouette)"
+,ARI medzi seedmi,0.4911518357251006,"tfidf + KMeans (k=30, silhouette)"
+,ARI medzi seedmi,0.4097979534733149,"tfidf + KMeans (k=30, silhouette)"
+,ARI medzi seedmi,0.4013661883505293,"tfidf + KMeans (k=30, silhouette)"
+,ARI medzi seedmi,0.4347548721685175,"tfidf + KMeans (k=30, silhouette)"
+,ARI medzi seedmi,0.49801160403778816,"tfidf + KMeans (k=30, silhouette)"
+,ARI medzi seedmi,0.44943146948233365,"tfidf + KMeans (k=30, silhouette)"
+,ARI medzi seedmi,0.42653585002850913,"tfidf + KMeans (k=30, silhouette)"
+,ARI medzi seedmi,0.47980341725345904,"tfidf + KMeans (k=30, silhouette)"
+,ARI medzi seedmi,0.3993813570339251,"tfidf + KMeans (k=30, silhouette)"
+,ARI medzi seedmi,0.4546059895253045,"tfidf + KMeans (k=30, silhouette)"
+,ARI medzi seedmi,0.5385225203776606,"tfidf + KMeans (k=30, silhouette)"
+,ARI medzi seedmi,0.6286048620685778,"tfidf + KMeans (k=30, silhouette)"
+,ARI medzi seedmi,0.5375525708956672,"tfidf + KMeans (k=30, silhouette)"
+,ARI medzi seedmi,0.5034960368936627,"tfidf + KMeans (k=30, silhouette)"
+,ARI medzi seedmi,0.46338636306997466,"tfidf + KMeans (k=30, silhouette)"
+,ARI medzi seedmi,0.47473366061114797,"tfidf + KMeans (k=30, silhouette)"
+,ARI medzi seedmi,0.4719729872346012,"tfidf + KMeans (k=30, silhouette)"
+,ARI medzi seedmi,0.4072881028705835,"tfidf + KMeans (k=30, silhouette)"
+,ARI medzi seedmi,0.557204084773823,"tfidf + KMeans (k=30, silhouette)"
+,ARI medzi seedmi,0.5318342833417842,"tfidf + KMeans (k=30, silhouette)"
+,ARI medzi seedmi,0.5194776399781095,"tfidf + KMeans (k=30, silhouette)"
+,ARI medzi seedmi,0.5169217175329922,"tfidf + KMeans (k=30, silhouette)"
+,ARI medzi seedmi,0.5183438759561616,"tfidf + KMeans (k=30, silhouette)"
+,ARI medzi seedmi,0.3795174112189887,"tfidf + KMeans (k=30, silhouette)"
+0.0,ARI voči kategóriám,0.2077735351705321,"e5-sk-small + KMeans (k=12, známe)"
+0.0,V-measure,0.3729765579749268,"e5-sk-small + KMeans (k=12, známe)"
+1.0,ARI voči kategóriám,0.19768581758599785,"e5-sk-small + KMeans (k=12, známe)"
+1.0,V-measure,0.3624348129082378,"e5-sk-small + KMeans (k=12, známe)"
+2.0,ARI voči kategóriám,0.19565105217814496,"e5-sk-small + KMeans (k=12, známe)"
+2.0,V-measure,0.3670159756287883,"e5-sk-small + KMeans (k=12, známe)"
+3.0,ARI voči kategóriám,0.18468828748175187,"e5-sk-small + KMeans (k=12, známe)"
+3.0,V-measure,0.3502374829077687,"e5-sk-small + KMeans (k=12, známe)"
+4.0,ARI voči kategóriám,0.19078529744095343,"e5-sk-small + KMeans (k=12, známe)"
+4.0,V-measure,0.35442523250510377,"e5-sk-small + KMeans (k=12, známe)"
+5.0,ARI voči kategóriám,0.20173445042904686,"e5-sk-small + KMeans (k=12, známe)"
+5.0,V-measure,0.3610104466517019,"e5-sk-small + KMeans (k=12, známe)"
+6.0,ARI voči kategóriám,0.205082477023617,"e5-sk-small + KMeans (k=12, známe)"
+6.0,V-measure,0.36070513190532183,"e5-sk-small + KMeans (k=12, známe)"
+7.0,ARI voči kategóriám,0.188702193591145,"e5-sk-small + KMeans (k=12, známe)"
+7.0,V-measure,0.34320128622699164,"e5-sk-small + KMeans (k=12, známe)"
+8.0,ARI voči kategóriám,0.20065222551362963,"e5-sk-small + KMeans (k=12, známe)"
+8.0,V-measure,0.36617691258849955,"e5-sk-small + KMeans (k=12, známe)"
+9.0,ARI voči kategóriám,0.19370029639686379,"e5-sk-small + KMeans (k=12, známe)"
+9.0,V-measure,0.3521442352773696,"e5-sk-small + KMeans (k=12, známe)"
+,ARI medzi seedmi,0.7142978077036709,"e5-sk-small + KMeans (k=12, známe)"
+,ARI medzi seedmi,0.7564860510351956,"e5-sk-small + KMeans (k=12, známe)"
+,ARI medzi seedmi,0.5909700466967485,"e5-sk-small + KMeans (k=12, známe)"
+,ARI medzi seedmi,0.7785651432755647,"e5-sk-small + KMeans (k=12, známe)"
+,ARI medzi seedmi,0.6824553031487505,"e5-sk-small + KMeans (k=12, známe)"
+,ARI medzi seedmi,0.8092380853283276,"e5-sk-small + KMeans (k=12, známe)"
+,ARI medzi seedmi,0.622030380553707,"e5-sk-small + KMeans (k=12, známe)"
+,ARI medzi seedmi,0.875349651460719,"e5-sk-small + KMeans (k=12, známe)"
+,ARI medzi seedmi,0.6793335289970581,"e5-sk-small + KMeans (k=12, známe)"
+,ARI medzi seedmi,0.7098743417516532,"e5-sk-small + KMeans (k=12, známe)"
+,ARI medzi seedmi,0.6464387134863677,"e5-sk-small + KMeans (k=12, známe)"
+,ARI medzi seedmi,0.7063091375550982,"e5-sk-small + KMeans (k=12, známe)"
+,ARI medzi seedmi,0.7604881516632779,"e5-sk-small + KMeans (k=12, známe)"
+,ARI medzi seedmi,0.7189287656086661,"e5-sk-small + KMeans (k=12, známe)"
+,ARI medzi seedmi,0.7362785820954114,"e5-sk-small + KMeans (k=12, známe)"
+,ARI medzi seedmi,0.72599157929314,"e5-sk-small + KMeans (k=12, známe)"
+,ARI medzi seedmi,0.8182321965681815,"e5-sk-small + KMeans (k=12, známe)"
+,ARI medzi seedmi,0.7067159214818175,"e5-sk-small + KMeans (k=12, známe)"
+,ARI medzi seedmi,0.7306444772574463,"e5-sk-small + KMeans (k=12, známe)"
+,ARI medzi seedmi,0.7035036038468648,"e5-sk-small + KMeans (k=12, známe)"
+,ARI medzi seedmi,0.791775889502703,"e5-sk-small + KMeans (k=12, známe)"
+,ARI medzi seedmi,0.6110835677084592,"e5-sk-small + KMeans (k=12, známe)"
+,ARI medzi seedmi,0.7574489911114856,"e5-sk-small + KMeans (k=12, známe)"
+,ARI medzi seedmi,0.68317618724935,"e5-sk-small + KMeans (k=12, známe)"
+,ARI medzi seedmi,0.5774464324255684,"e5-sk-small + KMeans (k=12, známe)"
+,ARI medzi seedmi,0.6215100559643753,"e5-sk-small + KMeans (k=12, známe)"
+,ARI medzi seedmi,0.602480854767823,"e5-sk-small + KMeans (k=12, známe)"
+,ARI medzi seedmi,0.6379788173357709,"e5-sk-small + KMeans (k=12, známe)"
+,ARI medzi seedmi,0.5946404013615473,"e5-sk-small + KMeans (k=12, známe)"
+,ARI medzi seedmi,0.6367595249612016,"e5-sk-small + KMeans (k=12, známe)"
+,ARI medzi seedmi,0.6791420684384382,"e5-sk-small + KMeans (k=12, známe)"
+,ARI medzi seedmi,0.8192382548947139,"e5-sk-small + KMeans (k=12, známe)"
+,ARI medzi seedmi,0.6443892551598811,"e5-sk-small + KMeans (k=12, známe)"
+,ARI medzi seedmi,0.776481045228091,"e5-sk-small + KMeans (k=12, známe)"
+,ARI medzi seedmi,0.6674689211430468,"e5-sk-small + KMeans (k=12, známe)"
+,ARI medzi seedmi,0.7140476862842196,"e5-sk-small + KMeans (k=12, známe)"
+,ARI medzi seedmi,0.6703953448888719,"e5-sk-small + KMeans (k=12, známe)"
+,ARI medzi seedmi,0.6585927066225351,"e5-sk-small + KMeans (k=12, známe)"
+,ARI medzi seedmi,0.7180439779499743,"e5-sk-small + KMeans (k=12, známe)"
+,ARI medzi seedmi,0.6825232988467724,"e5-sk-small + KMeans (k=12, známe)"
+,ARI medzi seedmi,0.7912936563695577,"e5-sk-small + KMeans (k=12, známe)"
+,ARI medzi seedmi,0.6701177876821945,"e5-sk-small + KMeans (k=12, známe)"
+,ARI medzi seedmi,0.6378291565404871,"e5-sk-small + KMeans (k=12, známe)"
+,ARI medzi seedmi,0.7410909536768063,"e5-sk-small + KMeans (k=12, známe)"
+,ARI medzi seedmi,0.6957410721645509,"e5-sk-small + KMeans (k=12, známe)"
+0.0,ARI voči kategóriám,0.2345164935351349,"e5-sk-small + KMeans (k=3, silhouette)"
+0.0,V-measure,0.31350681672968733,"e5-sk-small + KMeans (k=3, silhouette)"
+1.0,ARI voči kategóriám,0.22044518412368222,"e5-sk-small + KMeans (k=3, silhouette)"
+1.0,V-measure,0.3130762128941858,"e5-sk-small + KMeans (k=3, silhouette)"
+2.0,ARI voči kategóriám,0.21749114537097516,"e5-sk-small + KMeans (k=3, silhouette)"
+2.0,V-measure,0.30991169066893676,"e5-sk-small + KMeans (k=3, silhouette)"
+3.0,ARI voči kategóriám,0.22916345576923366,"e5-sk-small + KMeans (k=3, silhouette)"
+3.0,V-measure,0.3133944487207112,"e5-sk-small + KMeans (k=3, silhouette)"
+4.0,ARI voči kategóriám,0.2237287294658709,"e5-sk-small + KMeans (k=3, silhouette)"
+4.0,V-measure,0.31433219649440064,"e5-sk-small + KMeans (k=3, silhouette)"
+5.0,ARI voči kategóriám,0.229708937485061,"e5-sk-small + KMeans (k=3, silhouette)"
+5.0,V-measure,0.31315889348482223,"e5-sk-small + KMeans (k=3, silhouette)"
+6.0,ARI voči kategóriám,0.2197608487247856,"e5-sk-small + KMeans (k=3, silhouette)"
+6.0,V-measure,0.3124360968102789,"e5-sk-small + KMeans (k=3, silhouette)"
+7.0,ARI voči kategóriám,0.2238419007590271,"e5-sk-small + KMeans (k=3, silhouette)"
+7.0,V-measure,0.3124441399964867,"e5-sk-small + KMeans (k=3, silhouette)"
+8.0,ARI voči kategóriám,0.22959076214495427,"e5-sk-small + KMeans (k=3, silhouette)"
+8.0,V-measure,0.31399894992176625,"e5-sk-small + KMeans (k=3, silhouette)"
+9.0,ARI voči kategóriám,0.22029442984248526,"e5-sk-small + KMeans (k=3, silhouette)"
+9.0,V-measure,0.31200692535400104,"e5-sk-small + KMeans (k=3, silhouette)"
+,ARI medzi seedmi,0.9098416227554995,"e5-sk-small + KMeans (k=3, silhouette)"
+,ARI medzi seedmi,0.9117327093858735,"e5-sk-small + KMeans (k=3, silhouette)"
+,ARI medzi seedmi,0.9601327507061463,"e5-sk-small + KMeans (k=3, silhouette)"
+,ARI medzi seedmi,0.9211777108011971,"e5-sk-small + KMeans (k=3, silhouette)"
+,ARI medzi seedmi,0.9657427785506266,"e5-sk-small + KMeans (k=3, silhouette)"
+,ARI medzi seedmi,0.9097263107502652,"e5-sk-small + KMeans (k=3, silhouette)"
+,ARI medzi seedmi,0.9351019238939341,"e5-sk-small + KMeans (k=3, silhouette)"
+,ARI medzi seedmi,0.9567083919728682,"e5-sk-small + KMeans (k=3, silhouette)"
+,ARI medzi seedmi,0.9093613435047766,"e5-sk-small + KMeans (k=3, silhouette)"
+,ARI medzi seedmi,0.9873046395937892,"e5-sk-small + KMeans (k=3, silhouette)"
+,ARI medzi seedmi,0.947752083980559,"e5-sk-small + KMeans (k=3, silhouette)"
+,ARI medzi seedmi,0.9866035999290009,"e5-sk-small + KMeans (k=3, silhouette)"
+,ARI medzi seedmi,0.9429032714487651,"e5-sk-small + KMeans (k=3, silhouette)"
+,ARI medzi seedmi,0.9981329089370613,"e5-sk-small + KMeans (k=3, silhouette)"
+,ARI medzi seedmi,0.9727082249343604,"e5-sk-small + KMeans (k=3, silhouette)"
+,ARI medzi seedmi,0.9511677992862005,"e5-sk-small + KMeans (k=3, silhouette)"
+,ARI medzi seedmi,0.9947805218121029,"e5-sk-small + KMeans (k=3, silhouette)"
+,ARI medzi seedmi,0.941879025099138,"e5-sk-small + KMeans (k=3, silhouette)"
+,ARI medzi seedmi,0.9769245166186461,"e5-sk-small + KMeans (k=3, silhouette)"
+,ARI medzi seedmi,0.9424158487079984,"e5-sk-small + KMeans (k=3, silhouette)"
+,ARI medzi seedmi,0.9871843394391219,"e5-sk-small + KMeans (k=3, silhouette)"
+,ARI medzi seedmi,0.966040687579863,"e5-sk-small + KMeans (k=3, silhouette)"
+,ARI medzi seedmi,0.9464761240387862,"e5-sk-small + KMeans (k=3, silhouette)"
+,ARI medzi seedmi,0.9887871901735455,"e5-sk-small + KMeans (k=3, silhouette)"
+,ARI medzi seedmi,0.9601019740269156,"e5-sk-small + KMeans (k=3, silhouette)"
+,ARI medzi seedmi,0.990544614240026,"e5-sk-small + KMeans (k=3, silhouette)"
+,ARI medzi seedmi,0.9468975315909766,"e5-sk-small + KMeans (k=3, silhouette)"
+,ARI medzi seedmi,0.9726551835175765,"e5-sk-small + KMeans (k=3, silhouette)"
+,ARI medzi seedmi,0.9915276244378204,"e5-sk-small + KMeans (k=3, silhouette)"
+,ARI medzi seedmi,0.9455658073159646,"e5-sk-small + KMeans (k=3, silhouette)"
+,ARI medzi seedmi,0.9544841150325498,"e5-sk-small + KMeans (k=3, silhouette)"
+,ARI medzi seedmi,0.9857345283894176,"e5-sk-small + KMeans (k=3, silhouette)"
+,ARI medzi seedmi,0.9845065580556847,"e5-sk-small + KMeans (k=3, silhouette)"
+,ARI medzi seedmi,0.963539594435026,"e5-sk-small + KMeans (k=3, silhouette)"
+,ARI medzi seedmi,0.98437552870896,"e5-sk-small + KMeans (k=3, silhouette)"
+,ARI medzi seedmi,0.942785940504315,"e5-sk-small + KMeans (k=3, silhouette)"
+,ARI medzi seedmi,0.9669968137711346,"e5-sk-small + KMeans (k=3, silhouette)"
+,ARI medzi seedmi,0.9900350120078322,"e5-sk-small + KMeans (k=3, silhouette)"
+,ARI medzi seedmi,0.9414557467680453,"e5-sk-small + KMeans (k=3, silhouette)"
+,ARI medzi seedmi,0.9718443289617456,"e5-sk-small + KMeans (k=3, silhouette)"
+,ARI medzi seedmi,0.9503117492319972,"e5-sk-small + KMeans (k=3, silhouette)"
+,ARI medzi seedmi,0.9966438421894849,"e5-sk-small + KMeans (k=3, silhouette)"
+,ARI medzi seedmi,0.975134923707623,"e5-sk-small + KMeans (k=3, silhouette)"
+,ARI medzi seedmi,0.9704947970989892,"e5-sk-small + KMeans (k=3, silhouette)"
+,ARI medzi seedmi,0.9489779719979249,"e5-sk-small + KMeans (k=3, silhouette)"
+0.0,ARI voči kategóriám,0.1319730641243714,e5-sk-small + UMAP + HDBSCAN (eom)
+0.0,V-measure,0.2958464978786599,e5-sk-small + UMAP + HDBSCAN (eom)
+1.0,ARI voči kategóriám,0.1318952133941476,e5-sk-small + UMAP + HDBSCAN (eom)
+1.0,V-measure,0.29582998293808455,e5-sk-small + UMAP + HDBSCAN (eom)
+2.0,ARI voči kategóriám,0.13178995427994886,e5-sk-small + UMAP + HDBSCAN (eom)
+2.0,V-measure,0.29391124628309634,e5-sk-small + UMAP + HDBSCAN (eom)
+3.0,ARI voči kategóriám,0.1309168861602671,e5-sk-small + UMAP + HDBSCAN (eom)
+3.0,V-measure,0.293044377273431,e5-sk-small + UMAP + HDBSCAN (eom)
+4.0,ARI voči kategóriám,0.1308501325072898,e5-sk-small + UMAP + HDBSCAN (eom)
+4.0,V-measure,0.2924109125820041,e5-sk-small + UMAP + HDBSCAN (eom)
+5.0,ARI voči kategóriám,0.13199885491493382,e5-sk-small + UMAP + HDBSCAN (eom)
+5.0,V-measure,0.29426864553719834,e5-sk-small + UMAP + HDBSCAN (eom)
+6.0,ARI voči kategóriám,0.13019425513357022,e5-sk-small + UMAP + HDBSCAN (eom)
+6.0,V-measure,0.29005839459125987,e5-sk-small + UMAP + HDBSCAN (eom)
+7.0,ARI voči kategóriám,0.13174874592547295,e5-sk-small + UMAP + HDBSCAN (eom)
+7.0,V-measure,0.2952911875495969,e5-sk-small + UMAP + HDBSCAN (eom)
+8.0,ARI voči kategóriám,0.13177783194212006,e5-sk-small + UMAP + HDBSCAN (eom)
+8.0,V-measure,0.2955811637960903,e5-sk-small + UMAP + HDBSCAN (eom)
+9.0,ARI voči kategóriám,0.1324411296618806,e5-sk-small + UMAP + HDBSCAN (eom)
+9.0,V-measure,0.2934219159496714,e5-sk-small + UMAP + HDBSCAN (eom)
+,ARI medzi seedmi,0.994057617960301,e5-sk-small + UMAP + HDBSCAN (eom)
+,ARI medzi seedmi,0.9889733110939435,e5-sk-small + UMAP + HDBSCAN (eom)
+,ARI medzi seedmi,0.9830194966973048,e5-sk-small + UMAP + HDBSCAN (eom)
+,ARI medzi seedmi,0.9872804218212365,e5-sk-small + UMAP + HDBSCAN (eom)
+,ARI medzi seedmi,0.994057617960301,e5-sk-small + UMAP + HDBSCAN (eom)
+,ARI medzi seedmi,0.9897924827069526,e5-sk-small + UMAP + HDBSCAN (eom)
+,ARI medzi seedmi,0.9915176819776768,e5-sk-small + UMAP + HDBSCAN (eom)
+,ARI medzi seedmi,0.996601630876025,e5-sk-small + UMAP + HDBSCAN (eom)
+,ARI medzi seedmi,0.9864708525667538,e5-sk-small + UMAP + HDBSCAN (eom)
+,ARI medzi seedmi,0.9898318680799439,e5-sk-small + UMAP + HDBSCAN (eom)
+,ARI medzi seedmi,0.9872705982385338,e5-sk-small + UMAP + HDBSCAN (eom)
+,ARI medzi seedmi,0.9932174903639934,e5-sk-small + UMAP + HDBSCAN (eom)
+,ARI medzi seedmi,0.9932174903639934,e5-sk-small + UMAP + HDBSCAN (eom)
+,ARI medzi seedmi,0.9855661865478454,e5-sk-small + UMAP + HDBSCAN (eom)
+,ARI medzi seedmi,0.9957608025235136,e5-sk-small + UMAP + HDBSCAN (eom)
+,ARI medzi seedmi,0.9974538186145627,e5-sk-small + UMAP + HDBSCAN (eom)
+,ARI medzi seedmi,0.9907029366787126,e5-sk-small + UMAP + HDBSCAN (eom)
+,ARI medzi seedmi,0.9855773420810697,e5-sk-small + UMAP + HDBSCAN (eom)
+,ARI medzi seedmi,0.9898318680799439,e5-sk-small + UMAP + HDBSCAN (eom)
+,ARI medzi seedmi,0.984760475321312,e5-sk-small + UMAP + HDBSCAN (eom)
+,ARI medzi seedmi,0.9889562595325809,e5-sk-small + UMAP + HDBSCAN (eom)
+,ARI medzi seedmi,0.9906815073069444,e5-sk-small + UMAP + HDBSCAN (eom)
+,ARI medzi seedmi,0.9906743318754305,e5-sk-small + UMAP + HDBSCAN (eom)
+,ARI medzi seedmi,0.9890156042982801,e5-sk-small + UMAP + HDBSCAN (eom)
+,ARI medzi seedmi,0.9889647949632288,e5-sk-small + UMAP + HDBSCAN (eom)
+,ARI medzi seedmi,0.9855773420810697,e5-sk-small + UMAP + HDBSCAN (eom)
+,ARI medzi seedmi,0.9863869288797379,e5-sk-small + UMAP + HDBSCAN (eom)
+,ARI medzi seedmi,0.9847369723551194,e5-sk-small + UMAP + HDBSCAN (eom)
+,ARI medzi seedmi,0.9864185957185464,e5-sk-small + UMAP + HDBSCAN (eom)
+,ARI medzi seedmi,0.9881496407329842,e5-sk-small + UMAP + HDBSCAN (eom)
+,ARI medzi seedmi,0.9864500008185303,e5-sk-small + UMAP + HDBSCAN (eom)
+,ARI medzi seedmi,0.9872607523928462,e5-sk-small + UMAP + HDBSCAN (eom)
+,ARI medzi seedmi,0.992373667317896,e5-sk-small + UMAP + HDBSCAN (eom)
+,ARI medzi seedmi,0.9906743318754305,e5-sk-small + UMAP + HDBSCAN (eom)
+,ARI medzi seedmi,0.9890156042982801,e5-sk-small + UMAP + HDBSCAN (eom)
+,ARI medzi seedmi,0.9889562595325809,e5-sk-small + UMAP + HDBSCAN (eom)
+,ARI medzi seedmi,0.992373667317896,e5-sk-small + UMAP + HDBSCAN (eom)
+,ARI medzi seedmi,0.9923677948844817,e5-sk-small + UMAP + HDBSCAN (eom)
+,ARI medzi seedmi,0.9890156042982801,e5-sk-small + UMAP + HDBSCAN (eom)
+,ARI medzi seedmi,0.9864186184049342,e5-sk-small + UMAP + HDBSCAN (eom)
+,ARI medzi seedmi,0.9881037735143243,e5-sk-small + UMAP + HDBSCAN (eom)
+,ARI medzi seedmi,0.9847605788024923,e5-sk-small + UMAP + HDBSCAN (eom)
+,ARI medzi seedmi,0.9932174913039084,e5-sk-small + UMAP + HDBSCAN (eom)
+,ARI medzi seedmi,0.9915501803406513,e5-sk-small + UMAP + HDBSCAN (eom)
+,ARI medzi seedmi,0.9898552785195264,e5-sk-small + UMAP + HDBSCAN (eom)
+0.0,ARI voči kategóriám,0.006742320753201968,e5-sk-small + UMAP + HDBSCAN (leaf)
+0.0,V-measure,0.28023781317656377,e5-sk-small + UMAP + HDBSCAN (leaf)
+1.0,ARI voči kategóriám,-0.004589580287282064,e5-sk-small + UMAP + HDBSCAN (leaf)
+1.0,V-measure,0.27754304620878706,e5-sk-small + UMAP + HDBSCAN (leaf)
+2.0,ARI voči kategóriám,0.016208531394815217,e5-sk-small + UMAP + HDBSCAN (leaf)
+2.0,V-measure,0.2943465845210446,e5-sk-small + UMAP + HDBSCAN (leaf)
+3.0,ARI voči kategóriám,0.018481569776664358,e5-sk-small + UMAP + HDBSCAN (leaf)
+3.0,V-measure,0.29101227284636505,e5-sk-small + UMAP + HDBSCAN (leaf)
+4.0,ARI voči kategóriám,0.038005492720496956,e5-sk-small + UMAP + HDBSCAN (leaf)
+4.0,V-measure,0.2986326723731505,e5-sk-small + UMAP + HDBSCAN (leaf)
+5.0,ARI voči kategóriám,0.003437320229199003,e5-sk-small + UMAP + HDBSCAN (leaf)
+5.0,V-measure,0.28308632625650454,e5-sk-small + UMAP + HDBSCAN (leaf)
+6.0,ARI voči kategóriám,0.004708637043456994,e5-sk-small + UMAP + HDBSCAN (leaf)
+6.0,V-measure,0.2853318653547001,e5-sk-small + UMAP + HDBSCAN (leaf)
+7.0,ARI voči kategóriám,0.0030309682357848155,e5-sk-small + UMAP + HDBSCAN (leaf)
+7.0,V-measure,0.2837666963416898,e5-sk-small + UMAP + HDBSCAN (leaf)
+8.0,ARI voči kategóriám,0.026399453448068728,e5-sk-small + UMAP + HDBSCAN (leaf)
+8.0,V-measure,0.2894360472602005,e5-sk-small + UMAP + HDBSCAN (leaf)
+9.0,ARI voči kategóriám,0.017542347847403838,e5-sk-small + UMAP + HDBSCAN (leaf)
+9.0,V-measure,0.2935098704750665,e5-sk-small + UMAP + HDBSCAN (leaf)
+,ARI medzi seedmi,0.6980804030991578,e5-sk-small + UMAP + HDBSCAN (leaf)
+,ARI medzi seedmi,0.6834320705856597,e5-sk-small + UMAP + HDBSCAN (leaf)
+,ARI medzi seedmi,0.6696146685987281,e5-sk-small + UMAP + HDBSCAN (leaf)
+,ARI medzi seedmi,0.6402360168159841,e5-sk-small + UMAP + HDBSCAN (leaf)
+,ARI medzi seedmi,0.6342532367827564,e5-sk-small + UMAP + HDBSCAN (leaf)
+,ARI medzi seedmi,0.7094208351441841,e5-sk-small + UMAP + HDBSCAN (leaf)
+,ARI medzi seedmi,0.6589102168364896,e5-sk-small + UMAP + HDBSCAN (leaf)
+,ARI medzi seedmi,0.655501703264159,e5-sk-small + UMAP + HDBSCAN (leaf)
+,ARI medzi seedmi,0.7021155729821538,e5-sk-small + UMAP + HDBSCAN (leaf)
+,ARI medzi seedmi,0.6742103470100358,e5-sk-small + UMAP + HDBSCAN (leaf)
+,ARI medzi seedmi,0.6643218122504648,e5-sk-small + UMAP + HDBSCAN (leaf)
+,ARI medzi seedmi,0.6053256876205411,e5-sk-small + UMAP + HDBSCAN (leaf)
+,ARI medzi seedmi,0.6387361080220987,e5-sk-small + UMAP + HDBSCAN (leaf)
+,ARI medzi seedmi,0.6766839111123149,e5-sk-small + UMAP + HDBSCAN (leaf)
+,ARI medzi seedmi,0.6689789821451595,e5-sk-small + UMAP + HDBSCAN (leaf)
+,ARI medzi seedmi,0.6478058092961577,e5-sk-small + UMAP + HDBSCAN (leaf)
+,ARI medzi seedmi,0.6920292425398663,e5-sk-small + UMAP + HDBSCAN (leaf)
+,ARI medzi seedmi,0.6632311661297352,e5-sk-small + UMAP + HDBSCAN (leaf)
+,ARI medzi seedmi,0.6384523356980448,e5-sk-small + UMAP + HDBSCAN (leaf)
+,ARI medzi seedmi,0.6621449018912445,e5-sk-small + UMAP + HDBSCAN (leaf)
+,ARI medzi seedmi,0.6963156983213467,e5-sk-small + UMAP + HDBSCAN (leaf)
+,ARI medzi seedmi,0.6772568518488191,e5-sk-small + UMAP + HDBSCAN (leaf)
+,ARI medzi seedmi,0.655161913316566,e5-sk-small + UMAP + HDBSCAN (leaf)
+,ARI medzi seedmi,0.6796796821254761,e5-sk-small + UMAP + HDBSCAN (leaf)
+,ARI medzi seedmi,0.63532742027752,e5-sk-small + UMAP + HDBSCAN (leaf)
+,ARI medzi seedmi,0.656258806447289,e5-sk-small + UMAP + HDBSCAN (leaf)
+,ARI medzi seedmi,0.6793967765454006,e5-sk-small + UMAP + HDBSCAN (leaf)
+,ARI medzi seedmi,0.6714809038307709,e5-sk-small + UMAP + HDBSCAN (leaf)
+,ARI medzi seedmi,0.6303728117444217,e5-sk-small + UMAP + HDBSCAN (leaf)
+,ARI medzi seedmi,0.7178978434172169,e5-sk-small + UMAP + HDBSCAN (leaf)
+,ARI medzi seedmi,0.6050261735237294,e5-sk-small + UMAP + HDBSCAN (leaf)
+,ARI medzi seedmi,0.6427213565325778,e5-sk-small + UMAP + HDBSCAN (leaf)
+,ARI medzi seedmi,0.6094643515949731,e5-sk-small + UMAP + HDBSCAN (leaf)
+,ARI medzi seedmi,0.6658026021659897,e5-sk-small + UMAP + HDBSCAN (leaf)
+,ARI medzi seedmi,0.6709041122416813,e5-sk-small + UMAP + HDBSCAN (leaf)
+,ARI medzi seedmi,0.654650807578691,e5-sk-small + UMAP + HDBSCAN (leaf)
+,ARI medzi seedmi,0.6492062185265239,e5-sk-small + UMAP + HDBSCAN (leaf)
+,ARI medzi seedmi,0.6046355720302452,e5-sk-small + UMAP + HDBSCAN (leaf)
+,ARI medzi seedmi,0.670390579969669,e5-sk-small + UMAP + HDBSCAN (leaf)
+,ARI medzi seedmi,0.6941286247965626,e5-sk-small + UMAP + HDBSCAN (leaf)
+,ARI medzi seedmi,0.6442000718068868,e5-sk-small + UMAP + HDBSCAN (leaf)
+,ARI medzi seedmi,0.7050662412532598,e5-sk-small + UMAP + HDBSCAN (leaf)
+,ARI medzi seedmi,0.6365221922332701,e5-sk-small + UMAP + HDBSCAN (leaf)
+,ARI medzi seedmi,0.6878542958942895,e5-sk-small + UMAP + HDBSCAN (leaf)
+,ARI medzi seedmi,0.6698041279562656,e5-sk-small + UMAP + HDBSCAN (leaf)
+0.0,ARI voči kategóriám,0.24122152259052806,"me5-large-instruct + KMeans (k=12, známe)"
+0.0,V-measure,0.41602157666558015,"me5-large-instruct + KMeans (k=12, známe)"
+1.0,ARI voči kategóriám,0.22952132649862148,"me5-large-instruct + KMeans (k=12, známe)"
+1.0,V-measure,0.40890839774996907,"me5-large-instruct + KMeans (k=12, známe)"
+2.0,ARI voči kategóriám,0.2520467033836248,"me5-large-instruct + KMeans (k=12, známe)"
+2.0,V-measure,0.42430147560523085,"me5-large-instruct + KMeans (k=12, známe)"
+3.0,ARI voči kategóriám,0.26841478440722366,"me5-large-instruct + KMeans (k=12, známe)"
+3.0,V-measure,0.4276726893359191,"me5-large-instruct + KMeans (k=12, známe)"
+4.0,ARI voči kategóriám,0.2592631356123431,"me5-large-instruct + KMeans (k=12, známe)"
+4.0,V-measure,0.4171641747231134,"me5-large-instruct + KMeans (k=12, známe)"
+5.0,ARI voči kategóriám,0.24759029794498175,"me5-large-instruct + KMeans (k=12, známe)"
+5.0,V-measure,0.416915108554805,"me5-large-instruct + KMeans (k=12, známe)"
+6.0,ARI voči kategóriám,0.24949641415370657,"me5-large-instruct + KMeans (k=12, známe)"
+6.0,V-measure,0.41739186835754744,"me5-large-instruct + KMeans (k=12, známe)"
+7.0,ARI voči kategóriám,0.2562841728268108,"me5-large-instruct + KMeans (k=12, známe)"
+7.0,V-measure,0.41993690131573863,"me5-large-instruct + KMeans (k=12, známe)"
+8.0,ARI voči kategóriám,0.26640996073816825,"me5-large-instruct + KMeans (k=12, známe)"
+8.0,V-measure,0.42104547335183723,"me5-large-instruct + KMeans (k=12, známe)"
+9.0,ARI voči kategóriám,0.2536994523930471,"me5-large-instruct + KMeans (k=12, známe)"
+9.0,V-measure,0.42621852394728854,"me5-large-instruct + KMeans (k=12, známe)"
+,ARI medzi seedmi,0.6166068927995448,"me5-large-instruct + KMeans (k=12, známe)"
+,ARI medzi seedmi,0.6020176682798485,"me5-large-instruct + KMeans (k=12, známe)"
+,ARI medzi seedmi,0.5617265840923102,"me5-large-instruct + KMeans (k=12, známe)"
+,ARI medzi seedmi,0.6099599552209946,"me5-large-instruct + KMeans (k=12, známe)"
+,ARI medzi seedmi,0.6721746602684796,"me5-large-instruct + KMeans (k=12, známe)"
+,ARI medzi seedmi,0.6768767351249227,"me5-large-instruct + KMeans (k=12, známe)"
+,ARI medzi seedmi,0.7641073077987182,"me5-large-instruct + KMeans (k=12, známe)"
+,ARI medzi seedmi,0.7439736433059362,"me5-large-instruct + KMeans (k=12, známe)"
+,ARI medzi seedmi,0.5913239578599656,"me5-large-instruct + KMeans (k=12, známe)"
+,ARI medzi seedmi,0.7233855501576026,"me5-large-instruct + KMeans (k=12, známe)"
+,ARI medzi seedmi,0.6156477039065531,"me5-large-instruct + KMeans (k=12, známe)"
+,ARI medzi seedmi,0.560417922482147,"me5-large-instruct + KMeans (k=12, známe)"
+,ARI medzi seedmi,0.6842494482590863,"me5-large-instruct + KMeans (k=12, známe)"
+,ARI medzi seedmi,0.6821517240284182,"me5-large-instruct + KMeans (k=12, známe)"
+,ARI medzi seedmi,0.7147268750038146,"me5-large-instruct + KMeans (k=12, známe)"
+,ARI medzi seedmi,0.6902258595357453,"me5-large-instruct + KMeans (k=12, známe)"
+,ARI medzi seedmi,0.7216689060248951,"me5-large-instruct + KMeans (k=12, známe)"
+,ARI medzi seedmi,0.7713536399174433,"me5-large-instruct + KMeans (k=12, známe)"
+,ARI medzi seedmi,0.6570013970901614,"me5-large-instruct + KMeans (k=12, známe)"
+,ARI medzi seedmi,0.6784661514497292,"me5-large-instruct + KMeans (k=12, známe)"
+,ARI medzi seedmi,0.6822892579239855,"me5-large-instruct + KMeans (k=12, známe)"
+,ARI medzi seedmi,0.7309587694878752,"me5-large-instruct + KMeans (k=12, známe)"
+,ARI medzi seedmi,0.7154705709574392,"me5-large-instruct + KMeans (k=12, známe)"
+,ARI medzi seedmi,0.928012026452061,"me5-large-instruct + KMeans (k=12, známe)"
+,ARI medzi seedmi,0.5948886301910574,"me5-large-instruct + KMeans (k=12, známe)"
+,ARI medzi seedmi,0.5517908580345848,"me5-large-instruct + KMeans (k=12, známe)"
+,ARI medzi seedmi,0.5548119530577149,"me5-large-instruct + KMeans (k=12, známe)"
+,ARI medzi seedmi,0.5768953057294275,"me5-large-instruct + KMeans (k=12, známe)"
+,ARI medzi seedmi,0.5618439308034362,"me5-large-instruct + KMeans (k=12, známe)"
+,ARI medzi seedmi,0.8246214790245423,"me5-large-instruct + KMeans (k=12, známe)"
+,ARI medzi seedmi,0.782778666849991,"me5-large-instruct + KMeans (k=12, známe)"
+,ARI medzi seedmi,0.7800534328372949,"me5-large-instruct + KMeans (k=12, známe)"
+,ARI medzi seedmi,0.6894126423778645,"me5-large-instruct + KMeans (k=12, známe)"
+,ARI medzi seedmi,0.6675950746132339,"me5-large-instruct + KMeans (k=12, známe)"
+,ARI medzi seedmi,0.6381093052525492,"me5-large-instruct + KMeans (k=12, známe)"
+,ARI medzi seedmi,0.9836879274155581,"me5-large-instruct + KMeans (k=12, známe)"
+,ARI medzi seedmi,0.8523243388586484,"me5-large-instruct + KMeans (k=12, známe)"
+,ARI medzi seedmi,0.8313262786260174,"me5-large-instruct + KMeans (k=12, známe)"
+,ARI medzi seedmi,0.6583560411687079,"me5-large-instruct + KMeans (k=12, známe)"
+,ARI medzi seedmi,0.8543220095391648,"me5-large-instruct + KMeans (k=12, známe)"
+,ARI medzi seedmi,0.835961271836175,"me5-large-instruct + KMeans (k=12, známe)"
+,ARI medzi seedmi,0.6611924127614969,"me5-large-instruct + KMeans (k=12, známe)"
+,ARI medzi seedmi,0.9631495226923937,"me5-large-instruct + KMeans (k=12, známe)"
+,ARI medzi seedmi,0.6976059065933964,"me5-large-instruct + KMeans (k=12, známe)"
+,ARI medzi seedmi,0.6814164073750253,"me5-large-instruct + KMeans (k=12, známe)"
+0.0,ARI voči kategóriám,0.14261885947979233,"me5-large-instruct + KMeans (k=2, silhouette)"
+0.0,V-measure,0.31306406943101717,"me5-large-instruct + KMeans (k=2, silhouette)"
+1.0,ARI voči kategóriám,0.14261885947979233,"me5-large-instruct + KMeans (k=2, silhouette)"
+1.0,V-measure,0.31306406943101717,"me5-large-instruct + KMeans (k=2, silhouette)"
+2.0,ARI voči kategóriám,0.14261885947979233,"me5-large-instruct + KMeans (k=2, silhouette)"
+2.0,V-measure,0.31306406943101717,"me5-large-instruct + KMeans (k=2, silhouette)"
+3.0,ARI voči kategóriám,0.14261885947979233,"me5-large-instruct + KMeans (k=2, silhouette)"
+3.0,V-measure,0.31306406943101717,"me5-large-instruct + KMeans (k=2, silhouette)"
+4.0,ARI voči kategóriám,0.14261885947979233,"me5-large-instruct + KMeans (k=2, silhouette)"
+4.0,V-measure,0.31306406943101717,"me5-large-instruct + KMeans (k=2, silhouette)"
+5.0,ARI voči kategóriám,0.14261885947979233,"me5-large-instruct + KMeans (k=2, silhouette)"
+5.0,V-measure,0.31306406943101717,"me5-large-instruct + KMeans (k=2, silhouette)"
+6.0,ARI voči kategóriám,0.14261885947979233,"me5-large-instruct + KMeans (k=2, silhouette)"
+6.0,V-measure,0.31306406943101717,"me5-large-instruct + KMeans (k=2, silhouette)"
+7.0,ARI voči kategóriám,0.14261885947979233,"me5-large-instruct + KMeans (k=2, silhouette)"
+7.0,V-measure,0.31306406943101717,"me5-large-instruct + KMeans (k=2, silhouette)"
+8.0,ARI voči kategóriám,0.14261885947979233,"me5-large-instruct + KMeans (k=2, silhouette)"
+8.0,V-measure,0.31306406943101717,"me5-large-instruct + KMeans (k=2, silhouette)"
+9.0,ARI voči kategóriám,0.14261885947979233,"me5-large-instruct + KMeans (k=2, silhouette)"
+9.0,V-measure,0.31306406943101717,"me5-large-instruct + KMeans (k=2, silhouette)"
+,ARI medzi seedmi,1.0,"me5-large-instruct + KMeans (k=2, silhouette)"
+,ARI medzi seedmi,1.0,"me5-large-instruct + KMeans (k=2, silhouette)"
+,ARI medzi seedmi,1.0,"me5-large-instruct + KMeans (k=2, silhouette)"
+,ARI medzi seedmi,1.0,"me5-large-instruct + KMeans (k=2, silhouette)"
+,ARI medzi seedmi,1.0,"me5-large-instruct + KMeans (k=2, silhouette)"
+,ARI medzi seedmi,1.0,"me5-large-instruct + KMeans (k=2, silhouette)"
+,ARI medzi seedmi,1.0,"me5-large-instruct + KMeans (k=2, silhouette)"
+,ARI medzi seedmi,1.0,"me5-large-instruct + KMeans (k=2, silhouette)"
+,ARI medzi seedmi,1.0,"me5-large-instruct + KMeans (k=2, silhouette)"
+,ARI medzi seedmi,1.0,"me5-large-instruct + KMeans (k=2, silhouette)"
+,ARI medzi seedmi,1.0,"me5-large-instruct + KMeans (k=2, silhouette)"
+,ARI medzi seedmi,1.0,"me5-large-instruct + KMeans (k=2, silhouette)"
+,ARI medzi seedmi,1.0,"me5-large-instruct + KMeans (k=2, silhouette)"
+,ARI medzi seedmi,1.0,"me5-large-instruct + KMeans (k=2, silhouette)"
+,ARI medzi seedmi,1.0,"me5-large-instruct + KMeans (k=2, silhouette)"
+,ARI medzi seedmi,1.0,"me5-large-instruct + KMeans (k=2, silhouette)"
+,ARI medzi seedmi,1.0,"me5-large-instruct + KMeans (k=2, silhouette)"
+,ARI medzi seedmi,1.0,"me5-large-instruct + KMeans (k=2, silhouette)"
+,ARI medzi seedmi,1.0,"me5-large-instruct + KMeans (k=2, silhouette)"
+,ARI medzi seedmi,1.0,"me5-large-instruct + KMeans (k=2, silhouette)"
+,ARI medzi seedmi,1.0,"me5-large-instruct + KMeans (k=2, silhouette)"
+,ARI medzi seedmi,1.0,"me5-large-instruct + KMeans (k=2, silhouette)"
+,ARI medzi seedmi,1.0,"me5-large-instruct + KMeans (k=2, silhouette)"
+,ARI medzi seedmi,1.0,"me5-large-instruct + KMeans (k=2, silhouette)"
+,ARI medzi seedmi,1.0,"me5-large-instruct + KMeans (k=2, silhouette)"
+,ARI medzi seedmi,1.0,"me5-large-instruct + KMeans (k=2, silhouette)"
+,ARI medzi seedmi,1.0,"me5-large-instruct + KMeans (k=2, silhouette)"
+,ARI medzi seedmi,1.0,"me5-large-instruct + KMeans (k=2, silhouette)"
+,ARI medzi seedmi,1.0,"me5-large-instruct + KMeans (k=2, silhouette)"
+,ARI medzi seedmi,1.0,"me5-large-instruct + KMeans (k=2, silhouette)"
+,ARI medzi seedmi,1.0,"me5-large-instruct + KMeans (k=2, silhouette)"
+,ARI medzi seedmi,1.0,"me5-large-instruct + KMeans (k=2, silhouette)"
+,ARI medzi seedmi,1.0,"me5-large-instruct + KMeans (k=2, silhouette)"
+,ARI medzi seedmi,1.0,"me5-large-instruct + KMeans (k=2, silhouette)"
+,ARI medzi seedmi,1.0,"me5-large-instruct + KMeans (k=2, silhouette)"
+,ARI medzi seedmi,1.0,"me5-large-instruct + KMeans (k=2, silhouette)"
+,ARI medzi seedmi,1.0,"me5-large-instruct + KMeans (k=2, silhouette)"
+,ARI medzi seedmi,1.0,"me5-large-instruct + KMeans (k=2, silhouette)"
+,ARI medzi seedmi,1.0,"me5-large-instruct + KMeans (k=2, silhouette)"
+,ARI medzi seedmi,1.0,"me5-large-instruct + KMeans (k=2, silhouette)"
+,ARI medzi seedmi,1.0,"me5-large-instruct + KMeans (k=2, silhouette)"
+,ARI medzi seedmi,1.0,"me5-large-instruct + KMeans (k=2, silhouette)"
+,ARI medzi seedmi,1.0,"me5-large-instruct + KMeans (k=2, silhouette)"
+,ARI medzi seedmi,1.0,"me5-large-instruct + KMeans (k=2, silhouette)"
+,ARI medzi seedmi,1.0,"me5-large-instruct + KMeans (k=2, silhouette)"
+0.0,ARI voči kategóriám,0.030208843084972792,me5-large-instruct + UMAP + HDBSCAN (eom)
+0.0,V-measure,0.3203948816217924,me5-large-instruct + UMAP + HDBSCAN (eom)
+1.0,ARI voči kategóriám,0.026188688817020033,me5-large-instruct + UMAP + HDBSCAN (eom)
+1.0,V-measure,0.3188155291394454,me5-large-instruct + UMAP + HDBSCAN (eom)
+2.0,ARI voči kategóriám,0.02799553573878111,me5-large-instruct + UMAP + HDBSCAN (eom)
+2.0,V-measure,0.3210365280322623,me5-large-instruct + UMAP + HDBSCAN (eom)
+3.0,ARI voči kategóriám,0.025996980663624943,me5-large-instruct + UMAP + HDBSCAN (eom)
+3.0,V-measure,0.32331223162173717,me5-large-instruct + UMAP + HDBSCAN (eom)
+4.0,ARI voči kategóriám,0.026649638625871684,me5-large-instruct + UMAP + HDBSCAN (eom)
+4.0,V-measure,0.31994648421613403,me5-large-instruct + UMAP + HDBSCAN (eom)
+5.0,ARI voči kategóriám,0.02779715727671925,me5-large-instruct + UMAP + HDBSCAN (eom)
+5.0,V-measure,0.3214192949968539,me5-large-instruct + UMAP + HDBSCAN (eom)
+6.0,ARI voči kategóriám,0.02836265752278307,me5-large-instruct + UMAP + HDBSCAN (eom)
+6.0,V-measure,0.3206835336286778,me5-large-instruct + UMAP + HDBSCAN (eom)
+7.0,ARI voči kategóriám,0.024818970886972772,me5-large-instruct + UMAP + HDBSCAN (eom)
+7.0,V-measure,0.3168963995946267,me5-large-instruct + UMAP + HDBSCAN (eom)
+8.0,ARI voči kategóriám,0.029504016542749378,me5-large-instruct + UMAP + HDBSCAN (eom)
+8.0,V-measure,0.32122348597261624,me5-large-instruct + UMAP + HDBSCAN (eom)
+9.0,ARI voči kategóriám,0.02289079896781796,me5-large-instruct + UMAP + HDBSCAN (eom)
+9.0,V-measure,0.31701393994827365,me5-large-instruct + UMAP + HDBSCAN (eom)
+,ARI medzi seedmi,0.6372108322164776,me5-large-instruct + UMAP + HDBSCAN (eom)
+,ARI medzi seedmi,0.6634512381900282,me5-large-instruct + UMAP + HDBSCAN (eom)
+,ARI medzi seedmi,0.6488329339682625,me5-large-instruct + UMAP + HDBSCAN (eom)
+,ARI medzi seedmi,0.6394643165574592,me5-large-instruct + UMAP + HDBSCAN (eom)
+,ARI medzi seedmi,0.6361999905982555,me5-large-instruct + UMAP + HDBSCAN (eom)
+,ARI medzi seedmi,0.6518959039489222,me5-large-instruct + UMAP + HDBSCAN (eom)
+,ARI medzi seedmi,0.6384448277350561,me5-large-instruct + UMAP + HDBSCAN (eom)
+,ARI medzi seedmi,0.6576893369059835,me5-large-instruct + UMAP + HDBSCAN (eom)
+,ARI medzi seedmi,0.6482982693352004,me5-large-instruct + UMAP + HDBSCAN (eom)
+,ARI medzi seedmi,0.6441892270170805,me5-large-instruct + UMAP + HDBSCAN (eom)
+,ARI medzi seedmi,0.6319587837110221,me5-large-instruct + UMAP + HDBSCAN (eom)
+,ARI medzi seedmi,0.627996100892523,me5-large-instruct + UMAP + HDBSCAN (eom)
+,ARI medzi seedmi,0.6302520958413192,me5-large-instruct + UMAP + HDBSCAN (eom)
+,ARI medzi seedmi,0.6472364796526401,me5-large-instruct + UMAP + HDBSCAN (eom)
+,ARI medzi seedmi,0.5914616660991696,me5-large-instruct + UMAP + HDBSCAN (eom)
+,ARI medzi seedmi,0.651647639204562,me5-large-instruct + UMAP + HDBSCAN (eom)
+,ARI medzi seedmi,0.6495238673112046,me5-large-instruct + UMAP + HDBSCAN (eom)
+,ARI medzi seedmi,0.6262721426349369,me5-large-instruct + UMAP + HDBSCAN (eom)
+,ARI medzi seedmi,0.6854546897190013,me5-large-instruct + UMAP + HDBSCAN (eom)
+,ARI medzi seedmi,0.6837010540348966,me5-large-instruct + UMAP + HDBSCAN (eom)
+,ARI medzi seedmi,0.6373628535888918,me5-large-instruct + UMAP + HDBSCAN (eom)
+,ARI medzi seedmi,0.6872841315153734,me5-large-instruct + UMAP + HDBSCAN (eom)
+,ARI medzi seedmi,0.6459857508506425,me5-large-instruct + UMAP + HDBSCAN (eom)
+,ARI medzi seedmi,0.6635898115832662,me5-large-instruct + UMAP + HDBSCAN (eom)
+,ARI medzi seedmi,0.6433863531471736,me5-large-instruct + UMAP + HDBSCAN (eom)
+,ARI medzi seedmi,0.6394912229443398,me5-large-instruct + UMAP + HDBSCAN (eom)
+,ARI medzi seedmi,0.676115507366748,me5-large-instruct + UMAP + HDBSCAN (eom)
+,ARI medzi seedmi,0.6195210041767238,me5-large-instruct + UMAP + HDBSCAN (eom)
+,ARI medzi seedmi,0.6935354540536606,me5-large-instruct + UMAP + HDBSCAN (eom)
+,ARI medzi seedmi,0.6544273143042844,me5-large-instruct + UMAP + HDBSCAN (eom)
+,ARI medzi seedmi,0.6985854470694555,me5-large-instruct + UMAP + HDBSCAN (eom)
+,ARI medzi seedmi,0.653855432911996,me5-large-instruct + UMAP + HDBSCAN (eom)
+,ARI medzi seedmi,0.672398993583594,me5-large-instruct + UMAP + HDBSCAN (eom)
+,ARI medzi seedmi,0.6450929696216082,me5-large-instruct + UMAP + HDBSCAN (eom)
+,ARI medzi seedmi,0.6842977781080671,me5-large-instruct + UMAP + HDBSCAN (eom)
+,ARI medzi seedmi,0.6442919407217789,me5-large-instruct + UMAP + HDBSCAN (eom)
+,ARI medzi seedmi,0.6499703837296111,me5-large-instruct + UMAP + HDBSCAN (eom)
+,ARI medzi seedmi,0.6539366462036169,me5-large-instruct + UMAP + HDBSCAN (eom)
+,ARI medzi seedmi,0.654592039349268,me5-large-instruct + UMAP + HDBSCAN (eom)
+,ARI medzi seedmi,0.6268715311906654,me5-large-instruct + UMAP + HDBSCAN (eom)
+,ARI medzi seedmi,0.6653122840411184,me5-large-instruct + UMAP + HDBSCAN (eom)
+,ARI medzi seedmi,0.6644784452873184,me5-large-instruct + UMAP + HDBSCAN (eom)
+,ARI medzi seedmi,0.6149412805944959,me5-large-instruct + UMAP + HDBSCAN (eom)
+,ARI medzi seedmi,0.6469298563286895,me5-large-instruct + UMAP + HDBSCAN (eom)
+,ARI medzi seedmi,0.654674991332609,me5-large-instruct + UMAP + HDBSCAN (eom)
+0.0,ARI voči kategóriám,0.030487614012685023,me5-large-instruct + UMAP + HDBSCAN (leaf)
+0.0,V-measure,0.314172815181155,me5-large-instruct + UMAP + HDBSCAN (leaf)
+1.0,ARI voči kategóriám,0.02306602707131726,me5-large-instruct + UMAP + HDBSCAN (leaf)
+1.0,V-measure,0.31057675522422307,me5-large-instruct + UMAP + HDBSCAN (leaf)
+2.0,ARI voči kategóriám,0.025175915299449472,me5-large-instruct + UMAP + HDBSCAN (leaf)
+2.0,V-measure,0.314036049579202,me5-large-instruct + UMAP + HDBSCAN (leaf)
+3.0,ARI voči kategóriám,0.032374407512393094,me5-large-instruct + UMAP + HDBSCAN (leaf)
+3.0,V-measure,0.3121727602204858,me5-large-instruct + UMAP + HDBSCAN (leaf)
+4.0,ARI voči kategóriám,0.01998458182060703,me5-large-instruct + UMAP + HDBSCAN (leaf)
+4.0,V-measure,0.31435711528467947,me5-large-instruct + UMAP + HDBSCAN (leaf)
+5.0,ARI voči kategóriám,0.024096504476265854,me5-large-instruct + UMAP + HDBSCAN (leaf)
+5.0,V-measure,0.3125617026773153,me5-large-instruct + UMAP + HDBSCAN (leaf)
+6.0,ARI voči kategóriám,0.021440966721650703,me5-large-instruct + UMAP + HDBSCAN (leaf)
+6.0,V-measure,0.30609444702249816,me5-large-instruct + UMAP + HDBSCAN (leaf)
+7.0,ARI voči kategóriám,0.02306426494603462,me5-large-instruct + UMAP + HDBSCAN (leaf)
+7.0,V-measure,0.31222330719796054,me5-large-instruct + UMAP + HDBSCAN (leaf)
+8.0,ARI voči kategóriám,0.036773761023690656,me5-large-instruct + UMAP + HDBSCAN (leaf)
+8.0,V-measure,0.3133160353670131,me5-large-instruct + UMAP + HDBSCAN (leaf)
+9.0,ARI voči kategóriám,0.022599761052455012,me5-large-instruct + UMAP + HDBSCAN (leaf)
+9.0,V-measure,0.31378426597353803,me5-large-instruct + UMAP + HDBSCAN (leaf)
+,ARI medzi seedmi,0.6154075370972201,me5-large-instruct + UMAP + HDBSCAN (leaf)
+,ARI medzi seedmi,0.594039434161257,me5-large-instruct + UMAP + HDBSCAN (leaf)
+,ARI medzi seedmi,0.600421008815596,me5-large-instruct + UMAP + HDBSCAN (leaf)
+,ARI medzi seedmi,0.6466264743223911,me5-large-instruct + UMAP + HDBSCAN (leaf)
+,ARI medzi seedmi,0.6258171125257108,me5-large-instruct + UMAP + HDBSCAN (leaf)
+,ARI medzi seedmi,0.6237200027536655,me5-large-instruct + UMAP + HDBSCAN (leaf)
+,ARI medzi seedmi,0.6441275375862217,me5-large-instruct + UMAP + HDBSCAN (leaf)
+,ARI medzi seedmi,0.6484457038737681,me5-large-instruct + UMAP + HDBSCAN (leaf)
+,ARI medzi seedmi,0.6120263491799733,me5-large-instruct + UMAP + HDBSCAN (leaf)
+,ARI medzi seedmi,0.6304899648957911,me5-large-instruct + UMAP + HDBSCAN (leaf)
+,ARI medzi seedmi,0.5833017370642711,me5-large-instruct + UMAP + HDBSCAN (leaf)
+,ARI medzi seedmi,0.610600861446393,me5-large-instruct + UMAP + HDBSCAN (leaf)
+,ARI medzi seedmi,0.615603145554796,me5-large-instruct + UMAP + HDBSCAN (leaf)
+,ARI medzi seedmi,0.5766037324626799,me5-large-instruct + UMAP + HDBSCAN (leaf)
+,ARI medzi seedmi,0.5684953408257492,me5-large-instruct + UMAP + HDBSCAN (leaf)
+,ARI medzi seedmi,0.5996947816957879,me5-large-instruct + UMAP + HDBSCAN (leaf)
+,ARI medzi seedmi,0.621216006263173,me5-large-instruct + UMAP + HDBSCAN (leaf)
+,ARI medzi seedmi,0.5890913833780301,me5-large-instruct + UMAP + HDBSCAN (leaf)
+,ARI medzi seedmi,0.5982186321178073,me5-large-instruct + UMAP + HDBSCAN (leaf)
+,ARI medzi seedmi,0.6374809390797114,me5-large-instruct + UMAP + HDBSCAN (leaf)
+,ARI medzi seedmi,0.6292503469235666,me5-large-instruct + UMAP + HDBSCAN (leaf)
+,ARI medzi seedmi,0.6020001492126037,me5-large-instruct + UMAP + HDBSCAN (leaf)
+,ARI medzi seedmi,0.6142195024886181,me5-large-instruct + UMAP + HDBSCAN (leaf)
+,ARI medzi seedmi,0.6123561018996886,me5-large-instruct + UMAP + HDBSCAN (leaf)
+,ARI medzi seedmi,0.6012963246869187,me5-large-instruct + UMAP + HDBSCAN (leaf)
+,ARI medzi seedmi,0.6195140547347222,me5-large-instruct + UMAP + HDBSCAN (leaf)
+,ARI medzi seedmi,0.6257855942351348,me5-large-instruct + UMAP + HDBSCAN (leaf)
+,ARI medzi seedmi,0.608805351742913,me5-large-instruct + UMAP + HDBSCAN (leaf)
+,ARI medzi seedmi,0.6607985281719208,me5-large-instruct + UMAP + HDBSCAN (leaf)
+,ARI medzi seedmi,0.6198617137467454,me5-large-instruct + UMAP + HDBSCAN (leaf)
+,ARI medzi seedmi,0.6385087749585039,me5-large-instruct + UMAP + HDBSCAN (leaf)
+,ARI medzi seedmi,0.617151608991973,me5-large-instruct + UMAP + HDBSCAN (leaf)
+,ARI medzi seedmi,0.6352632647280088,me5-large-instruct + UMAP + HDBSCAN (leaf)
+,ARI medzi seedmi,0.6328869545566922,me5-large-instruct + UMAP + HDBSCAN (leaf)
+,ARI medzi seedmi,0.6545606928177323,me5-large-instruct + UMAP + HDBSCAN (leaf)
+,ARI medzi seedmi,0.636751773629225,me5-large-instruct + UMAP + HDBSCAN (leaf)
+,ARI medzi seedmi,0.6303381474294782,me5-large-instruct + UMAP + HDBSCAN (leaf)
+,ARI medzi seedmi,0.6614143864882497,me5-large-instruct + UMAP + HDBSCAN (leaf)
+,ARI medzi seedmi,0.6432619527661376,me5-large-instruct + UMAP + HDBSCAN (leaf)
+,ARI medzi seedmi,0.6342989188323038,me5-large-instruct + UMAP + HDBSCAN (leaf)
+,ARI medzi seedmi,0.6422215597693894,me5-large-instruct + UMAP + HDBSCAN (leaf)
+,ARI medzi seedmi,0.6377131959651506,me5-large-instruct + UMAP + HDBSCAN (leaf)
+,ARI medzi seedmi,0.6261065477903615,me5-large-instruct + UMAP + HDBSCAN (leaf)
+,ARI medzi seedmi,0.625215084020702,me5-large-instruct + UMAP + HDBSCAN (leaf)
+,ARI medzi seedmi,0.638682129911344,me5-large-instruct + UMAP + HDBSCAN (leaf)

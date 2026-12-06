@@ -1,0 +1,3 @@
+model,prefix,v_measure_mean,v_measure_std
+e5-sk-small,'',0.5319940744981648,0.0038975785239334358
+e5-sk-small-query,'query: ',0.4969918839253239,0.008044341670331983

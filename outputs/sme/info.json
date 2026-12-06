@@ -1,0 +1,36 @@
+{
+  "dataset": "sme",
+  "stats": {
+    "n_docs": 7233,
+    "n_categories": 12,
+    "mean_words": 20.0,
+    "median_words": 19.0,
+    "category_counts": {
+      "svet": 2738,
+      "domov": 1315,
+      "ekonomika": 1276,
+      "sport": 878,
+      "bratislava": 296,
+      "tech": 250,
+      "auto": 117,
+      "kultura": 110,
+      "zena": 88,
+      "komentare": 88,
+      "primar": 51,
+      "cestovanie": 26
+    }
+  },
+  "preprocess": {
+    "n_before": 7233,
+    "removed_empty": 0,
+    "removed_short": 0,
+    "removed_duplicates": 0,
+    "n_after": 7233
+  },
+  "license": "obsah © Petit Press (akademické použitie), split MIT",
+  "example": {
+    "raw": "Fico: Je úspech, že na summite EÚ odznela aj téma dvojitej kvality potravín Podľa neho je dvojitá kvalita potravín príkladom rozdeľovania Európanov na občanov prvej a druhej kategórie.",
+    "tfidf": "fico úspech summita eú odznieť téma dvojitý kvalita potravina dvojitý kvalita potravina príklad rozdeľovanie európan občan prvý druhý kategória",
+    "embedding": "Fico: Je úspech, že na summite EÚ odznela aj téma dvojitej kvality potravín Podľa neho je dvojitá kvalita potravín príkladom rozdeľovania Európanov na občanov prvej a druhej kategórie."
+  }
+}
